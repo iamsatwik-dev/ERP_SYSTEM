@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.satwik.erp",
+        "sha256_cert_fingerprints": ["4D:30:B6:32:7A:83:E4:72:22:12:C4:45:1E:B6:5D:C8:23:28:51:0C:EB:01:19:03:7E:EC:BE:8D:0F:DD:FA:65"]
+      }
+    }]
